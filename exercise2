@@ -1,0 +1,9 @@
+function Staircase(n) {
+  for (let i = 1; i <= n; i++) {
+    //.repeat(i) repite el texto la cantidad de veces que valga el indice
+    console.log("#".repeat(i));
+  }
+}
+
+// Llamar la funcion esta vez con 3 numeros
+Staircase(3);
